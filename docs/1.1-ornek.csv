@@ -1,0 +1,31 @@
+﻿Proje;IPv6 ve Ağ Servisleri
+Tarih;2026-12-20 13:31
+Puan;Serbest çalışma
+
+Kategori;Kural;Cihaz;Puan;Durum;Detay;Öneri
+
+IPv4
+Ping Matrisi (satır=kaynak);Backup-SRV;Branch-Laptop;Branch-PC-01;Branch-Printer;DNS-Server-01;HQ-Laptop-01;HQ-PC-01;HQ-PC-02;Web-Server-01
+Backup-SRV;-;OK;OK;OK;OK;OK;OK;OK;OK
+Branch-Laptop;OK;-;OK;OK;OK;OK;OK;OK;OK
+Branch-PC-01;OK;OK;-;OK;OK;OK;OK;OK;OK
+Branch-Printer;OK;OK;OK;-;OK;OK;OK;OK;OK
+DNS-Server-01;OK;OK;OK;OK;-;OK;OK;OK;OK
+HQ-Laptop-01;OK;OK;OK;OK;OK;-;OK;OK;OK
+HQ-PC-01;OK;OK;OK;OK;OK;OK;-;OK;OK
+HQ-PC-02;OK;OK;OK;OK;OK;OK;OK;-;OK
+Web-Server-01;OK;OK;OK;OK;OK;OK;OK;OK;-
+
+IPv6
+Ping Matrisi (satır=kaynak);Backup-SRV;Branch-Laptop;Branch-PC-01;Branch-Printer;DNS-Server-01;HQ-Laptop-01;HQ-PC-01;HQ-PC-02;Web-Server-01
+Backup-SRV;-;OK;OK;OK;OK;OK;OK;OK;OK
+Branch-Laptop;OK;-;OK;OK;OK;OK;OK;OK;OK
+Branch-PC-01;OK;OK;-;OK;OK;OK;OK;OK;OK
+Branch-Printer;OK;OK;OK;-;OK;OK;OK;OK;OK
+DNS-Server-01;OK;OK;OK;OK;-;OK;OK;OK;OK
+HQ-Laptop-01;OK;OK;OK;OK;OK;-;OK;OK;OK
+HQ-PC-01;OK;OK;OK;OK;OK;OK;-;OK;OK
+HQ-PC-02;OK;OK;OK;OK;OK;OK;OK;-;OK
+Web-Server-01;OK;OK;OK;OK;OK;OK;OK;OK;-
+
+Önem;Cihaz;Kategori;Bulgu;Öneri

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <None Include="..\..\docs\QUICK_START.md" Link="QUICK_START.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <EmbeddedResource Include="Theme/en.json" LogicalName="NetSim.English" />
+    <None Include="..\..\docs\IPv6-Servisler.nsim" Link="IPv6-Servisler.nsim" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\docs\KULLANIM_KILAVUZU.md" Link="KULLANIM_KILAVUZU.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <ProjectReference Include="..\NetSim.Core\NetSim.Core.csproj" />
+    <ProjectReference Include="..\NetSim.Data\NetSim.Data.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>TopoKurgu</AssemblyName>
+    <ApplicationIcon>Studio.ico</ApplicationIcon>
+    <Product>TopoKurgu</Product>
+    <Version>1.5.1</Version>
+  </PropertyGroup>
+
+</Project>
